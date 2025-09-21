@@ -1,0 +1,13 @@
+{
+    "name": "Miniboss Spawner",
+    "description": "Spawns minibosses during assaults",
+    "version": "1.3",
+    "author": "HELLDIVERS ASSAULT IN PROGRESS",
+    "contact": "",
+    "hooks": [
+        {"hook_id": "lib/managers/group_ai_states/groupaistatebase", "script_path": "groupaistatebase_miniboss.lua"},
+        {"hook_id": "lib/units/enemies/cop/copdamage", "script_path": "copdamage_miniboss.lua"},
+        {"hook_id": "lib/managers/group_ai_states/groupaistatebesiege", "script_path": "miniboss_spawner.lua"},
+        {"hook_id": "lib/units/enemies/cop/copbrain", "script_path": "grenade_boss_behavior.lua"}
+    ]
+}
